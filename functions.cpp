@@ -72,4 +72,38 @@ using namespace std;
 //     cout << "Minimum of two numbers: " << minOfTwo(10, 5)<< endl; //? calling the function with arguments and printing the returned value
 // }
 
-// TODO :
+// TODO : Calculte sum of numbers from 1 to n;
+
+// void sumN(int n)
+// {
+//     int sum = 0;
+//     for (int i = 1; i <= n; i++)
+//     {
+//         sum += i;
+//     }
+//     cout << "Sum of numbers from 1 to " << n << " is: " << sum << endl;
+// }
+
+// int main()
+// {
+//     sumN(10); //? calling the function with argument 10
+//     sumN(15); //? calling the function with argument 15
+// }
+
+// TODO: Calcule n factorial;
+
+int factorialN(int n)
+{
+    int factorial = 1;
+    for (int i = 1; i <= n; i++)
+    {
+        factorial *= i;
+    }
+    return factorial;
+}
+
+int main()
+{
+
+    cout << "Factorial of 'n' is: " << factorialN(5) << endl; //? calling the function with argument n and printing the returned value
+}
