@@ -1,0 +1,75 @@
+#include <iostream>
+using namespace std;
+
+// returnType printHello()   // ?function return type -> function name -> printHello()
+// {
+//     cout << "Hello, World!" << endl;
+// }
+
+// ? this is functions definition
+// void printHello() // ? this function is not returning any value, (Means it is simply printing) so the return type is void
+// {
+//     cout << "Hello, World!" << endl;
+// }
+// int main()
+// {
+//     printHello(); //?calling the function or invoking the function
+//     return 0;
+// }
+
+// int printHello() // ? this function is returning an integer value, so the return type is int
+// {
+//     cout << "Hello, World!" << endl;
+//     return 5; // ? returning an integer value
+// }
+
+// int main()
+// {
+//     int value = printHello();                    //? stroring the returned value in a variable
+//      cout << printHello() << endl; // ? printing the returned value it can also be written like this.
+//     cout << "Returned value: " << value << endl; // ? printing the returned value
+//     return 0;
+// }
+
+// TODO: function with parameters
+
+// ! Parameters are the variables and arguments are the values passed to the function when it is called. The parameters are defined in the function definition, while the arguments are provided during the function call.
+
+//? sum of two numbers
+
+// int calSum(int num1, int num2)
+// {
+//     return num1 + num2;
+// }
+
+// int main()
+// {
+//     cout << "Calling the function with arguments..." << endl;
+
+//     int sum = calSum(10, 5);        //? calling the function with arguments and storing the returned value in a variable
+//     cout << "Sum: " << sum << endl; //? printing the returned value
+// }
+
+// TODO : Minimum and Maximum of two numbers;
+
+// int minOfTwo(int a, int b)   //? Parmeters
+// {
+//     if (a < b)
+//     {
+//         return a;
+//     }
+//     else
+//     {
+//         return b;
+//     }
+// }
+
+// int main()
+// {
+
+//     cout << "Minimum of two numbers: " << minOfTwo(10, 5)<< endl; //? calling the function with arguments and printing the returned value
+// }
+
+
+
+// TODO : 
