@@ -39,7 +39,7 @@ using namespace std;
 
 //? sum of two numbers
 
-// int calSum(int num1, int num2)
+// int calculateSum(int num1, int num2)
 // {
 //     return num1 + num2;
 // }
@@ -48,7 +48,7 @@ using namespace std;
 // {
 //     cout << "Calling the function with arguments..." << endl;
 
-//     int sum = calSum(10, 5);        //? calling the function with arguments and storing the returned value in a variable
+//     int sum = calculateSum(10, 5);        //? calling the function with arguments and storing the returned value in a variable
 //     cout << "Sum: " << sum << endl; //? printing the returned value
 // }
 
@@ -92,18 +92,82 @@ using namespace std;
 
 // TODO: Calcule n factorial;
 
-int factorialN(int n)
+// int factorialN(int n)
+// {
+//     int factorial = 1;
+//     for (int i = 1; i <= n; i++)
+//     {
+//         factorial *= i;
+//     }
+//     return factorial;
+// }
+
+// int main()
+// {
+//     cout << "Enter a number to calculate its factorial: ";
+//     int n;
+//     cin >> n; //? taking input from user
+//     if (n < 0)
+//     {
+
+//         cout << "Please enter a non-negative integer." << endl;
+//         return 0;
+//     }
+
+//     cout << "Factorial of " << n << " is: " << factorialN(n) << endl; //? calling the function with argument n and printing the returned value
+// }
+
+// TODO: Function Pass by Value:
+
+// int calculateSum(int a, int b) //? Parameters
+// {
+//     return a + b;
+// }
+
+// int main()
+// {
+//     int x, y;
+//     x = 5;
+//     y = 10;
+//     calculateSum(x, y);                 //? calling the function with arguments
+//     cout << calculateSum(x, y) << endl; //? printing the returned value
+//     return 0;
+// }
+
+// void changeX(int x)
+// {
+//     x = 2 * x;
+//     cout << "x = " << x << endl;
+// }
+
+// int main()
+// {
+//     int x = 5;
+//     changeX(x);//? calling the function with argument x
+//     cout << "x = " << x << endl; //? printing the value of x after function call
+//     return 0;
+// }
+
+int sumOfDigits(int num)
 {
-    int factorial = 1;
-    for (int i = 1; i <= n; i++)
+    int sum = 0;
+    while (num > 0)
     {
-        factorial *= i;
+        sum += num % 10;
+        num /= 10;
     }
-    return factorial;
+    return sum;
 }
 
 int main()
 {
-
-    cout << "Factorial of 'n' is: " << factorialN(5) << endl; //? calling the function with argument n and printing the returned value
+    cout << "Enter a number to calculate the sum of its digits: ";
+    int num;
+    cin >> num; //? taking input from user
+    if (num < 0)
+    {
+        cout << "Please enter a non-negative integer." << endl;
+        return 0;
+    }
+    cout << "Sum of digits of " << num << " is: " << sumOfDigits(num) << endl;
 }
