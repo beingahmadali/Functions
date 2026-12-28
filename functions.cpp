@@ -148,26 +148,49 @@ using namespace std;
 //     return 0;
 // }
 
-int sumOfDigits(int num)
+// int sumOfDigits(int num)
+// {
+//     int sum = 0;
+//     while (num > 0)
+//     {
+//         sum += num % 10;
+//         num /= 10;
+//     }
+//     return sum;
+// }
+
+// int main()
+// {
+//     cout << "Enter a number to calculate the sum of its digits: ";
+//     int num;
+//     cin >> num; //? taking input from user
+//     if (num < 0)
+//     {
+//         cout << "Please enter a non-negative integer." << endl;
+//         return 0;
+//     }
+//     cout << "Sum of digits of " << num << " is: " << sumOfDigits(num) << endl;
+// }
+
+int multiply(int a, int b) //? Parameters
 {
-    int sum = 0;
-    while (num > 0)
-    {
-        sum += num % 10;
-        num /= 10;
-    }
-    return sum;
+    return a * b;
+}
+
+double multiply(double a, double b) //? Parameters
+{
+    return a * b;
+}
+
+int multiply(int a, int b, int c) //? Parameters
+{
+    return a * b * c;
 }
 
 int main()
 {
-    cout << "Enter a number to calculate the sum of its digits: ";
-    int num;
-    cin >> num; //? taking input from user
-    if (num < 0)
-    {
-        cout << "Please enter a non-negative integer." << endl;
-        return 0;
-    }
-    cout << "Sum of digits of " << num << " is: " << sumOfDigits(num) << endl;
+    cout << "Multiplication of two integers: " << multiply(5, 10) << endl;      //? calling the function with arguments
+    cout << "Multiplication of two doubles: " << multiply(5.5, 10.5) << endl;   //? calling the function with arguments
+    cout << "Multiplication of three integers: " << multiply(5, 10, 2) << endl; //? calling the function with arguments
+    return 0;
 }
